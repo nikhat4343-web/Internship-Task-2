@@ -1,0 +1,196 @@
+/* Base Reset and Typography */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f4f7f6 0%, #e8f0fe 100%);
+    color: #233142;
+}
+
+/* --- STEP 3: Flexbox Layout --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #1f3c88 0%, #2d6cdf 100%);
+    color: white;
+    padding: 16px 30px;
+    box-shadow: 0 4px 12px rgba(31, 60, 136, 0.2);
+}
+.navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+}
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.nav-links a:hover {
+    color: #dfe9ff;
+}
+
+.hero {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 30px;
+}
+.hero h1 {
+    margin: 6px 0 10px;
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+}
+.hero-tag {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #dfe9ff;
+    color: #2d6cdf;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+.hero-text {
+    margin: 0;
+    color: #5b6b7f;
+}
+
+/* --- STEP 3: CSS Grid Layout --- */
+.container {
+    display: grid;
+    /* Sidebar gets 1 fraction, main content gets 2 fractions of space */
+    grid-template-columns: 1fr 2fr; 
+    gap: 25px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Responsive Media Query for smaller screens */
+@media (max-width: 768px) {
+    .container {
+        /* Changes to a single column on mobile */
+        grid-template-columns: 1fr; 
+    }
+}
+
+/* Generic Card Styles for sections */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(35, 49, 66, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(35, 49, 66, 0.12);
+}
+h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+}
+
+/* --- STEP 1: Form Styling --- */
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box; /* Prevents padding from breaking width */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.submit-btn {
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #3498db 0%, #2d6cdf 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.submit-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(45, 108, 223, 0.2);
+}
+.form-status {
+    min-height: 24px;
+    margin-bottom: 12px;
+    color: #2e7d32;
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+.form-status.show {
+    opacity: 1;
+}
+.error-msg {
+    color: #e74c3c;
+    font-size: 0.85em;
+    display: none; /* Hidden by default */
+    margin-top: 5px;
+}
+
+/* --- STEP 4: To-Do List Styling --- */
+.todo-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.todo-input-group input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#addTaskBtn {
+    background: linear-gradient(90deg, #2ecc71 0%, #27ae60 100%);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+#addTaskBtn:hover {
+    transform: translateY(-1px);
+}
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+#taskList li {
+    background: #fdfdfd;
+    padding: 10px;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #3498db;
+    border-radius: 6px;
+}
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.delete-btn:hover {
+    background-color: #c0392b;
+}

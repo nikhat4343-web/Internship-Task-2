@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Learning Project</title>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MyWebProject</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Tasks</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <p class="hero-tag">Frontend Learning Project</p>
+            <h1>Build, test, and refine your web ideas</h1>
+            <p class="hero-text">A simple responsive dashboard with a task manager and a contact form.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <aside class="card">
+            <h2>To-Do List</h2>
+            <div class="todo-input-group">
+                <input type="text" id="taskInput" placeholder="Add a new task...">
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+            <ul id="taskList"></ul>
+        </aside>
+
+        <main class="card">
+            <h2>Contact Support</h2>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <div class="error-msg" id="nameError">Name is required.</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="text" id="email" placeholder="Enter your email">
+                    <div class="error-msg" id="emailError">Please enter a valid email.</div>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </main>
+
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>
